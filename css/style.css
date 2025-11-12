@@ -1,0 +1,117 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #f7ecde;
+}
+
+@font-face {
+    font-family: Pacificocursive;
+    src: url(../fonts/Pacifico/Pacifico-Regular.ttf);
+}
+
+@font-face {
+    font-family: Poppins;
+    src: url(../fonts/Poppins-Regular.ttf);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h5 {
+    font-family: "Pacificocursive";
+}
+
+p {
+    font-family: "Poppins", sans-serif;
+}
+
+:root {
+    --main-color: #343434;
+    --Light-black: #1c1c1c;
+    --text-parghra: #748182;
+    --white-color: #fff;
+}
+
+hr {
+    border-top: 3px dashed black;
+}
+
+.test h1{
+    background-image: linear-gradient(to bottom, transparent 50%, #fec25f 50%);
+    width: 20%;
+    margin: auto;
+    transition: background-position 3s ease-in-out;
+}
+
+.test h1:hover {
+    background-image: linear-gradient(to bottom, #fec25f 50%, #fec25f 50%);
+    background-position: bottom;
+
+}
+
+.btnVisit {
+    background-color: #9eb23b;
+
+    border: #9eb23b;
+    border-radius: 5px;
+    padding: 9px 20px;
+    color: white;
+}
+
+.btnDelete {
+    background-color: #eb1d37;
+    border: #eb1d37;
+    border-radius: 5px;
+    padding: 9px 20px;
+    color: white;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    justify-content: center;
+    align-items: center;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.4);
+    z-index: 999;
+}
+
+.modal-content {
+    background: #fff;
+    padding: 25px 30px;
+    border-radius: 10px;
+    width: 400px;
+    position: relative;
+    font-family: "Poppins", sans-serif;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.modal-content h4 {
+    font-weight: 600;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.modal-content ul {
+    list-style: none;
+    padding: 0;
+}
+
+.modal-content li {
+    margin-bottom: 8px;
+    color: #b33a3a;
+    font-size: 15px;
+}
+
+.close-btn {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 22px;
+    cursor: pointer;
+    color: #444;
+}
